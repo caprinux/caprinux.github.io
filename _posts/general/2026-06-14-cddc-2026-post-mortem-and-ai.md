@@ -1,5 +1,5 @@
 ---
-title: Reflections of CDDC 2026 and my thoughts on AI in CTFs
+title: CDDC 2026 Post-Mortem - The Death of CTFs
 description: cddc reflections
 date: 2026-06-11 20:00:00 +0800
 categories: [general]
